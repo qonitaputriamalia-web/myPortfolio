@@ -565,3 +565,8 @@ a,button,summary,label,input{touch-action:manipulation}
   .idx,.yr{top:14px}
   .hv{font-size:30px;padding-top:12px}
 }
+
+/* Music button */
+#mus[aria-pressed=true]{color:var(--acc)}
+:root[data-motion=on] #mus[aria-pressed=true]{animation:musPulse 3.2s ease-in-out infinite}
+@keyframes musPulse{50%{opacity:.55}}
