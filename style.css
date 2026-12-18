@@ -433,8 +433,10 @@ dialog dt{font:11px var(--mono);color:var(--mu);text-transform:uppercase;padding
   .col{padding:10px 16px 24px}
   .hd{font-size:clamp(46px,14vw,76px)}
   .xp{grid-template-columns:1fr}
-  .cap{left:16px;right:16px;bottom:14px}
+  .cap{left:16px;right:16px;bottom:14px;display:grid;justify-content:start;gap:6px;line-height:1.45}
   .idx{left:16px}.yr{right:16px}
+  .r{min-height:44px;padding:10px 0}
+  .r.sel .n{font-size:clamp(20px,6vw,28px)}
   summary{grid-template-columns:56px minmax(0,1fr) auto;gap:8px;padding:12px}
   .bdy{padding:6px 14px 16px 14px}
   .tabea-sub{display:block;margin-left:0;margin-top:4px}
